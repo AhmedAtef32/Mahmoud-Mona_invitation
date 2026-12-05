@@ -1,0 +1,26 @@
+<!-- Intro Video Overlay (Always rendered, visually hides via opacity) -->
+<app-intro-video></app-intro-video>
+
+<!-- Main Wedding Sections (Scrollable) -->
+<div class="min-h-screen bg-[#f7f4ee]" [class.hidden]="!videoLoaded()">
+  <!-- Hero Section -->
+  <app-hero></app-hero>
+
+  <!-- Invitation Section -->
+  <app-invitation id="invitation"></app-invitation>
+
+  <!-- Location Map Section -->
+  <app-map></app-map>
+
+  <!-- Wedding Passions Letter -->
+  <app-wedding-letter></app-wedding-letter>
+
+  <!-- Ending Letter Section -->
+  <app-ending-letter></app-ending-letter>
+
+  <!-- Floating Music Control -->
+  <app-music-control></app-music-control>
+</div>
+
+<!-- Footer Section -->
+<app-footer></app-footer>

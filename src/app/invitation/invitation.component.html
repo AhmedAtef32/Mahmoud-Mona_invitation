@@ -1,0 +1,110 @@
+<section
+  id="invitation"
+  aria-labelledby="invitation-title"
+  class="relative overflow-hidden bg-[#f7f4ee] px-5 py-20 sm:px-8 sm:py-28 md:py-36"
+  [class.opacity-0]="state.isVideoPlaying()"
+  [class.pointer-events-none]="state.isVideoPlaying()"
+>
+  <div
+    class="pointer-events-none absolute -left-28 top-24 h-64 w-64 rounded-full border border-[#cfb783]/30 sm:h-96 sm:w-96"
+    aria-hidden="true"
+  ></div>
+  <div
+    class="pointer-events-none absolute -right-32 bottom-10 h-72 w-72 rounded-full border border-[#cfb783]/30 sm:h-[28rem] sm:w-[28rem]"
+    aria-hidden="true"
+  ></div>
+
+  <article
+    class="relative mx-auto max-w-4xl border border-[#cfb783]/70 bg-[#fbf9f4] px-5 py-12 text-center shadow-[0_24px_80px_rgba(75,59,40,.08)] sm:px-12 sm:py-16 md:px-20 md:py-20"
+  >
+    <div
+      class="pointer-events-none absolute inset-[7px] border border-[#cfb783]/35 sm:inset-3"
+      aria-hidden="true"
+    ></div>
+    <div class="relative">
+      <p
+        class="font-sans text-[10px] uppercase tracking-[.34em] text-[#806843] sm:text-xs"
+      >
+        A celebration of love
+      </p>
+      <div
+        class="mx-auto my-7 flex items-center justify-center gap-3 text-[#a88a58]"
+        aria-hidden="true"
+      >
+        <span class="h-px w-10 bg-[#cfb783] sm:w-16"></span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          class="h-6 w-6"
+          aria-hidden="true"
+        >
+          <path
+            d="M12 0.5 14.8 8.2 23 11l-8.2 2.8L12 22l-2.8-8.2L1 11l8.2-2.8L12 0.5Z"
+          />
+        </svg>
+        <span class="h-px w-10 bg-[#cfb783] sm:w-16"></span>
+      </div>
+      <h2
+        id="invitation-title"
+        class="font-serif text-3xl font-normal leading-tight text-[#45392e] sm:text-4xl md:text-5xl"
+      >
+        Together with our families
+      </h2>
+      <p class="mt-4 font-serif text-lg italic text-[#806843] sm:text-xl">
+        joyfully invite you to celebrate
+      </p>
+
+      <div
+        class="my-9 flex flex-col items-center justify-center gap-0 text-[#715735] sm:my-12 sm:flex-row sm:gap-5 md:gap-8"
+      >
+        <span class="font-script text-6xl leading-tight sm:text-7xl md:text-8xl"
+          >Mahmoud Mekawy</span
+        >
+        <span
+          class="font-serif text-3xl italic text-[#b3945c] sm:text-4xl"
+          aria-label="and"
+          >&amp;</span
+        >
+        <span class="font-script text-6xl leading-tight sm:text-7xl md:text-8xl"
+          >Mona Zaki</span
+        >
+      </div>
+
+      <div class="mx-auto h-px w-16 bg-[#b3945c]/70"></div>
+      <p
+        class="mt-8 font-sans text-[10px] uppercase tracking-[.3em] text-[#806843] sm:text-xs"
+      >
+        The wedding celebration
+      </p>
+      <time
+        datetime="2027-02-06"
+        class="mt-3 block font-serif text-3xl text-[#45392e] sm:text-4xl md:text-5xl"
+      >
+        Saturday, February 6
+      </time>
+      <p class="mt-2 font-serif text-lg text-[#806843] sm:text-xl">
+        Two thousand and twenty-seven
+      </p>
+      <p
+        class="mt-5 font-sans text-xs tracking-[.12em] text-[#51483d] sm:text-sm"
+      >
+        7:00 PM <span class="px-2 text-[#b3945c]">·</span> KENZ Hall - Ramsis
+        Complex
+      </p>
+
+      <div class="mx-auto my-10 h-px max-w-xs bg-[#cfb783]/55 sm:my-12"></div>
+      <div class="mx-auto max-w-xl">
+        <app-countdown></app-countdown>
+      </div>
+
+      <button
+        type="button"
+        (click)="saveToCalendar()"
+        class="mt-10 inline-flex min-h-12 items-center justify-center bg-[#715735] px-8 py-3 font-sans text-[10px] uppercase tracking-[.24em] text-[#fffdf8] shadow-sm transition-colors hover:bg-[#56432b] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#715735] sm:mt-12 sm:text-xs"
+      >
+        Save the date
+      </button>
+    </div>
+  </article>
+</section>
